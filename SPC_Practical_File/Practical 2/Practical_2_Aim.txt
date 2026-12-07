@@ -1,0 +1,36 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 2
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Print Hello, C! with comments and basic program structure
+
+AIM
+---
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment
+with main() function and basic syntax. Compile and run the program.
+
+CONCEPT USED
+------------
+Header file, main function, block structure, single-line and multi-line comments.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_2.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_2.c -o Practical_2
+  ./Practical_2          (on Windows: Practical_2.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  (no input required)
+
+SAMPLE OUTPUT
+-------------
+  Hello, C!

@@ -1,0 +1,36 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 14
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Generate the Fibonacci series
+
+AIM
+---
+Implement a program to generate the Fibonacci series.
+
+CONCEPT USED
+------------
+Loop iteration and updating previous/current terms.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_14.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_14.c -o Practical_14
+  ./Practical_14          (on Windows: Practical_14.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  10
+
+SAMPLE OUTPUT
+-------------
+  How many terms? 10
+  0 1 1 2 3 5 8 13 21 34 

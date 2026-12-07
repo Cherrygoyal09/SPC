@@ -1,0 +1,41 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 25
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Find the transpose of a matrix using arrays
+
+AIM
+---
+Use array concept to find transpose of a Matrix.
+
+CONCEPT USED
+------------
+Two-dimensional arrays and row-column interchange for transpose.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_25.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_25.c -o Practical_25
+  ./Practical_25          (on Windows: Practical_25.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  1 2 3 | 4 5 6 | 7 8 9
+
+SAMPLE OUTPUT
+-------------
+  Enter 3x3 matrix: 1 2 3
+  4 5 6
+  7 8 9
+  Transpose:
+  1 4 7 
+  2 5 8 
+  3 6 9 

@@ -1,0 +1,39 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 18
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Print first 10 Fibonacci numbers, sum even numbers till N and use loop controls
+
+AIM
+---
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N,
+(c) use break/continue/goto in a loop.
+
+CONCEPT USED
+------------
+break, continue and goto demonstrations with Fibonacci and even sum.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_18.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_18.c -o Practical_18
+  ./Practical_18          (on Windows: Practical_18.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  (no input required)
+
+SAMPLE OUTPUT
+-------------
+  First 10 Fibonacci terms: 0 1 1 2 3 5 8 13 21 34 
+  Even-term sum=44
+  1 2 3 4 6 7 8 
+  End

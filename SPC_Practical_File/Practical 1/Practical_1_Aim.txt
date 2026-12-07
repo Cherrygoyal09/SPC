@@ -1,0 +1,36 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 1
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Install C compiler, set up IDE and run the first Hello, World! program
+
+AIM
+---
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!"
+program. Understand program structure, preprocessors, and compilation flow.
+
+CONCEPT USED
+------------
+Installation of GCC compiler, IDE setup, compilation, execution and program structure.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_1.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_1.c -o Practical_1
+  ./Practical_1          (on Windows: Practical_1.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  (no input required)
+
+SAMPLE OUTPUT
+-------------
+  Hello, World!

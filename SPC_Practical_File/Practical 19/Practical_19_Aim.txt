@@ -1,0 +1,36 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 19
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Display prime numbers between intervals using a function
+
+AIM
+---
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+CONCEPT USED
+------------
+Function definition/call, parameters, return values and loop-based primality.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_19.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_19.c -o Practical_19
+  ./Practical_19          (on Windows: Practical_19.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  10 50
+
+SAMPLE OUTPUT
+-------------
+  Enter range: 10 50
+  11 13 17 19 23 29 31 37 41 43 47 

@@ -1,0 +1,38 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 24
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Multiply two matrices using multidimensional arrays
+
+AIM
+---
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+CONCEPT USED
+------------
+Matrix dimensions, nested loops and triple-loop matrix multiplication.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_24.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_24.c -o Practical_24
+  ./Practical_24          (on Windows: Practical_24.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  1 2 3 4 | 5 6 7 8
+
+SAMPLE OUTPUT
+-------------
+  Enter A: 1 2 3 4
+  Enter B: 5 6 7 8
+  19 22 
+  43 50 

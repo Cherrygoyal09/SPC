@@ -1,0 +1,41 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 4
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Input name, age and marks in three subjects; display formatted details
+
+AIM
+---
+Write a C program to take user input of name, age, and marks in three subjects. Print the
+details in a formatted way.
+
+CONCEPT USED
+------------
+Character/string input, integer input and formatted output using printf/scanf.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_4.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_4.c -o Practical_4
+  ./Practical_4          (on Windows: Practical_4.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  Cherry | 85 90 78
+
+SAMPLE OUTPUT
+-------------
+  Enter name: Cherry
+  Enter marks in three subjects: 85 90 78
+  Name: Cherry
+  Marks: 85.00, 90.00, 78.00
+  Total: 253.00
+  Average: 84.33

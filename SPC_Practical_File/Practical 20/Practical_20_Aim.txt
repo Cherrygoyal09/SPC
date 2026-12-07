@@ -1,0 +1,39 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 20
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+User-defined functions for factorial, prime checking and swapping
+
+AIM
+---
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and
+(c) swapping two numbers.
+
+CONCEPT USED
+------------
+User-defined functions, return values, pointer parameters and function reuse.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_20.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_20.c -o Practical_20
+  ./Practical_20          (on Windows: Practical_20.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  5 | 4 9
+
+SAMPLE OUTPUT
+-------------
+  Enter n: 5
+  Factorial=120 Prime=Yes
+  Enter two values: 4 9
+  Swapped: 9 4

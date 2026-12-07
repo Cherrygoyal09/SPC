@@ -1,0 +1,36 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 21
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Experiment with auto, static, register and extern variables
+
+AIM
+---
+Experiment with auto, static, register, and extern variables.
+
+CONCEPT USED
+------------
+Storage classes and scope/lifetime using a function and global variable.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_21.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_21.c -o Practical_21
+  ./Practical_21          (on Windows: Practical_21.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  (no input required)
+
+SAMPLE OUTPUT
+-------------
+  auto=1 static=1 register=2 extern=10
+  auto=1 static=2 register=2 extern=10

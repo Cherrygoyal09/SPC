@@ -1,0 +1,40 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 7
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Perform arithmetic, relational, logical, assignment, increment/decrement and bitwise operations
+
+AIM
+---
+Implement a program to perform arithmetic, relational, logical, assignment,
+increment/decrement, and bitwise operations. Display results clearly.
+
+CONCEPT USED
+------------
+Operators and expression evaluation with formatted results.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_7.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_7.c -o Practical_7
+  ./Practical_7          (on Windows: Practical_7.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  (no input required)
+
+SAMPLE OUTPUT
+-------------
+  Arithmetic: 17 7 60 2 2
+  Relational: 1 0
+  Logical: 1 1
+  Assignment/increment: 14 6
+  Bitwise: 6 14 8

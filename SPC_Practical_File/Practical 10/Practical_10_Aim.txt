@@ -1,0 +1,38 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 10
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Calculate grades and display grade remarks using switch-case
+
+AIM
+---
+Create a program that calculates grades based on marks using if-else-if and else-if ladder.
+Implement a switch-case for displaying grade remarks.
+
+CONCEPT USED
+------------
+Conditional statements and selection based on marks/grade.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_10.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_10.c -o Practical_10
+  ./Practical_10          (on Windows: Practical_10.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  86
+
+SAMPLE OUTPUT
+-------------
+  Enter marks (0-100): 86
+  Grade: B
+  Remark: Very Good

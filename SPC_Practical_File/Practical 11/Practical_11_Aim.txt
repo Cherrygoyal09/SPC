@@ -1,0 +1,36 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 11
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Print the sum of first n natural numbers using while loop
+
+AIM
+---
+Create a program using while loop to print the sum of first n natural numbers.
+
+CONCEPT USED
+------------
+While-loop condition, counter update and cumulative sum.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_11.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_11.c -o Practical_11
+  ./Practical_11          (on Windows: Practical_11.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  10
+
+SAMPLE OUTPUT
+-------------
+  Enter n: 10
+  Sum = 55

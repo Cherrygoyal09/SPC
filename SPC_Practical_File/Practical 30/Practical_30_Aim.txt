@@ -1,0 +1,56 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 30
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Use in-built string functions in a menu-driven program
+
+AIM
+---
+Write a menu driven program to show the use of in-built string functions like strlen,
+strcat, strcpy, strcmp, strrev etc.
+
+CONCEPT USED
+------------
+String input and use of strlen, strcpy, strcat and strcmp.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_30.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_30.c -o Practical_30
+  ./Practical_30          (on Windows: Practical_30.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  hello | world | 1 | 2 | 3 | 4 | 0
+
+SAMPLE OUTPUT
+-------------
+  Enter first string: hello
+  Enter second string: world
+  
+  1 Length 2 Copy 3 Concatenate 4 Compare 0 Exit
+  Choice: 1
+  Length=5
+  
+  1 Length 2 Copy 3 Concatenate 4 Compare 0 Exit
+  Choice: 2
+  Copied: world
+  
+  1 Length 2 Copy 3 Concatenate 4 Compare 0 Exit
+  Choice: 3
+  Joined: worldworld
+  
+  1 Length 2 Copy 3 Concatenate 4 Compare 0 Exit
+  Choice: 4
+  Compare result=119
+  
+  1 Length 2 Copy 3 Concatenate 4 Compare 0 Exit
+  Choice: 0

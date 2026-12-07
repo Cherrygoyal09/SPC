@@ -1,0 +1,47 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 29
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Store five employee records using array of structures and array within structure
+
+AIM
+---
+Implement in C to store the information of five employees using both concepts i.e. array of
+structure and array within structure.
+
+CONCEPT USED
+------------
+Array of structures, input/output of records and field access.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_29.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_29.c -o Practical_29
+  ./Practical_29          (on Windows: Practical_29.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  1 Neha 45000 | 2 Arjun 52000 | 3 Simran 48000 | 4 Rohit 51000 | 5 Pooja 60000
+
+SAMPLE OUTPUT
+-------------
+  Enter ID name salary for employee 1: 1 Neha 45000
+  Enter ID name salary for employee 2: 2 Arjun 52000
+  Enter ID name salary for employee 3: 3 Simran 48000
+  Enter ID name salary for employee 4: 4 Rohit 51000
+  Enter ID name salary for employee 5: 5 Pooja 60000
+  
+  Employee records
+  1 Neha            45000.00
+  2 Arjun           52000.00
+  3 Simran          48000.00
+  4 Rohit           51000.00
+  5 Pooja           60000.00

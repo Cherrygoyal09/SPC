@@ -1,0 +1,46 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 22
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Store student marks in an array and perform matrix addition
+
+AIM
+---
+Create a program to store marks of students in an array, calculate total, average, and find
+highest/lowest marks. Also implement a 2D array for matrix addition.
+
+CONCEPT USED
+------------
+Two-dimensional arrays, loops, averages, maximum and matrix addition.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_22.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_22.c -o Practical_22
+  ./Practical_22          (on Windows: Practical_22.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  78 85 90 | 66 72 80 | 91 88 95 | 1 2 3 4 | 5 6 7 8
+
+SAMPLE OUTPUT
+-------------
+  Enter 3 marks for student 1: 78 85 90
+  Enter 3 marks for student 2: 66 72 80
+  Enter 3 marks for student 3: 91 88 95
+  Student 1 average=84.33
+  Student 2 average=72.67
+  Student 3 average=91.33
+  Enter matrix A (2x2): 1 2 3 4
+  Enter matrix B (2x2): 5 6 7 8
+  Sum matrix:
+  6 8 
+  10 12 

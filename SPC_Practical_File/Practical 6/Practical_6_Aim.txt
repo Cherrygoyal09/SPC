@@ -1,0 +1,39 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 6
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Demonstrate data types, type modifiers and sizeof()
+
+AIM
+---
+Write a program to demonstrate different data types and type modifiers. Print sizes using
+sizeof() and perform sample arithmetic operations.
+
+CONCEPT USED
+------------
+signed, unsigned, short and long integer types; sizeof operator.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_6.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_6.c -o Practical_6
+  ./Practical_6          (on Windows: Practical_6.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  (no input required)
+
+SAMPLE OUTPUT
+-------------
+  short=-12 size=2
+  unsigned=25 size=4
+  long=123456 size=8
+  long long=987654321 size=8

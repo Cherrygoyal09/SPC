@@ -1,0 +1,39 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 15
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Use switch-case for vowel/consonant and positive/negative/zero checks
+
+AIM
+---
+Write the following programs using switch case statement: (i) To check that an input
+alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero.
+
+CONCEPT USED
+------------
+Switch-case selection, character cases and sign checks.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_15.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_15.c -o Practical_15
+  ./Practical_15          (on Windows: Practical_15.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  e | -7
+
+SAMPLE OUTPUT
+-------------
+  Enter alphabet: e
+  Vowel
+  Enter number: -7
+  Negative

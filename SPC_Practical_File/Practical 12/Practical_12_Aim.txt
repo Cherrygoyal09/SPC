@@ -1,0 +1,36 @@
+==============================================================================
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0106)  -  PRACTICAL 12
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Sunil Gupta, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Check an Armstrong number using for loop
+
+AIM
+---
+Create a program to check a number is Armstrong or not using for loop.
+
+CONCEPT USED
+------------
+Digit extraction using modulus/division and power calculation.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_12.c   (C source program)
+
+HOW TO COMPILE AND RUN
+----------------------
+  gcc Practical_12.c -o Practical_12
+  ./Practical_12          (on Windows: Practical_12.exe)
+
+SAMPLE INPUT USED FOR THE OUTPUT SCREENSHOT
+-------------------------------------------
+  153
+
+SAMPLE OUTPUT
+-------------
+  Enter a number: 153
+  Armstrong number
